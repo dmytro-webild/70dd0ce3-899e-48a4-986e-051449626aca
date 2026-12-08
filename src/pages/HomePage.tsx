@@ -199,21 +199,21 @@ export default function HomePage() {
               quote: "[Kundenstimme folgt]",
               name: "[Name]",
               role: "[Betrieb]",
-              imageSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
+              imageSrc: "data:image/svg+xml,%3Csvg xmlns=?_wi=1'http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
               imageAlt: "[Name]"
             },
             {
               quote: "[Kundenstimme folgt]",
               name: "[Name]",
               role: "[Betrieb]",
-              imageSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
+              imageSrc: "data:image/svg+xml,%3Csvg xmlns=?_wi=2'http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
               imageAlt: "[Name]"
             },
             {
               quote: "[Kundenstimme folgt]",
               name: "[Name]",
               role: "[Betrieb]",
-              imageSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
+              imageSrc: "data:image/svg+xml,%3Csvg xmlns=?_wi=3'http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
               imageAlt: "[Name]"
             }
           ]}
