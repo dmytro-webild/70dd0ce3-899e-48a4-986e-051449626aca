@@ -73,24 +73,39 @@ function makeFloorTexture() {
   return texture;
 }
 
+const particleImg = new Image();
+particleImg.crossOrigin = "anonymous";
+particleImg.src = "https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920301-b1tlef3w.png";
+
 function makeLogoGeometry(count: number, width: number) {
   const size = 512;
   const draw = (ctx: CanvasRenderingContext2D) => {
     ctx.fillStyle = "#000";
     ctx.fillRect(0, 0, size, size);
-    ctx.strokeStyle = "#fff";
+
+    if (particleImg.complete && particleImg.naturalWidth > 0) {
+      ctx.drawImage(particleImg, 40, 40, 432, 432);
+      return;
+    }
+
+    // Tonnenhalle icon fallback vector
     ctx.fillStyle = "#fff";
-    ctx.lineWidth = 70;
-    ctx.lineCap = "round";
     ctx.beginPath();
-    ctx.moveTo(140, 120);
-    ctx.lineTo(140, 290);
-    ctx.arc(256, 290, 116, Math.PI, 0, true);
-    ctx.lineTo(372, 120);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.arc(256, 196, 40, 0, Math.PI * 2);
+    ctx.arc(256, 256, 190, Math.PI, 0, false);
+    ctx.lineTo(446, 450);
+    ctx.lineTo(66, 450);
+    ctx.closePath();
     ctx.fill();
+
+    // Doorway cutout
+    ctx.fillStyle = "#000";
+    ctx.fillRect(180, 290, 152, 160);
+
+    // Horizontal bars
+    ctx.fillStyle = "#fff";
+    [316, 350, 384, 418].forEach((y) => {
+      ctx.fillRect(180, y, 152, 14);
+    });
   };
 
   const canvas = document.createElement("canvas");
@@ -677,14 +692,14 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,2,6,0.75)_100%)]" />
 
         <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center">
-          <p className="text-platinum font-(family-name:--font-heading) text-[clamp(1.75rem,3vw,2.5rem)] leading-none tracking-tight">{brand}</p>
+          <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontside Logo" className="h-8 md:h-10 w-auto object-contain" />
           <div className="h-px w-[min(12rem,50vw)] overflow-hidden bg-white/15">
             <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-white/80" />
           </div>
         </div>
 
         <div ref={hudRef} className="pointer-events-none invisible absolute inset-x-0 top-0 flex opacity-0 items-start p-6 md:p-8 text-white">
-          <p className="text-sm font-medium tracking-tight">{brand}</p>
+          <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontside Logo" className="h-6 md:h-7 w-auto object-contain" />
         </div>
 
         <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white">

@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Undertow Studio"
+          brand="Frontside"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -28,94 +28,94 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Undertow",
-            description: "A web design studio. We build websites people fall into."
+            title: "Frontside",
+            description: "Ein Webdesign-Studio aus Augsburg. Wir bauen Websites, die man nicht wegscrollt."
           }}
           chapters={[
             {
               index: "01",
-              title: "Every screen is a site we shipped.",
-              description: "Watches, cars, coffee, safaris, hotels. Every one of them is live.",
+              title: "Jede Wand zeigt ein Projekt von uns.",
+              description: "Für Handwerk, Gastronomie, Dienstleister und E-Commerce.",
               from: 0.14,
               to: 0.32,
               align: "left"
             },
             {
               index: "02",
-              title: "Scroll faster. The walls keep up.",
-              description: "Dive and the screens spin with you. Climb back up and they turn the other way.",
+              title: "Scrollen Sie schneller. Die Wände drehen mit.",
+              description: "Eintauchen und die Bildschirme bewegen sich in Ihrem Tempo.",
               from: 0.36,
               to: 0.54,
               align: "right"
             },
             {
               index: "03",
-              title: "At the bottom, there's room for one more.",
-              description: "Yours.",
+              title: "Hier unten ist noch Platz für eine Website.",
+              description: "Ihre.",
               from: 0.58,
               to: 0.72,
               align: "left"
             }
           ]}
           length={7}
-          scrollHint="Scroll to dive"
-          interactionHint="Hover to scatter · Drag to spin"
+          scrollHint="Scrollen und eintauchen"
+          interactionHint="Mit der Maus streuen · Ziehen zum Drehen"
         />
       </div>
 
       <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
         <ServicesParticleBento
-          label="Services"
-          title="What we build"
-          description="One studio for everything your site needs, from the first sketch to the thousandth visitor."
+          label="Leistungen"
+          title="Was wir machen"
+          description="Ein Studio für alles, was Ihre Website braucht – von der ersten Skizze bis zum tausendsten Besucher."
           items={[
             {
-              title: "Web design",
-              description: "Sites that look like nobody else's. Art direction, layouts and motion, designed screen by screen.",
+              title: "Webdesign",
+              description: "Websites, die nach Ihnen aussehen. Layout, Animation und Texte aus einer Hand.",
               tags: [
-                "Art direction",
-                "UI design",
-                "Motion"
+                "Design",
+                "Animation",
+                "Mobil"
               ],
               icon: "browser"
             },
             {
-              title: "Development",
-              description: "Fast, accessible builds on modern stacks. Animations that hold sixty frames.",
+              title: "Umsetzung",
+              description: "Schnell online, sauber gebaut, auf jedem Gerät flüssig.",
               tags: [
-                "Next.js",
-                "WebGL",
-                "CMS"
+                "7 Tage",
+                "Responsive",
+                "Pflege"
               ],
               icon: "code"
             },
             {
-              title: "Brand identity",
-              description: "Names, logos, type and colour that carry from the homepage to the business card.",
+              title: "Logo & Auftritt",
+              description: "Logo, Farben und Schrift, damit Ihr Betrieb überall gleich aussieht.",
               tags: [
                 "Logo",
-                "Visual system",
-                "Guidelines"
+                "Farben",
+                "Schrift"
               ],
               icon: "nib"
             },
             {
-              title: "E-commerce",
-              description: "Stores built to sell. Product pages and checkouts that turn browsers into buyers.",
+              title: "Domain & Hosting",
+              description: "Domain, Hosting und E-Mail – wir richten alles ein.",
               tags: [
-                "Shopify",
-                "Checkout",
-                "Conversion"
+                "Domain",
+                "Hosting",
+                "E-Mail"
               ],
               icon: "bag"
             },
             {
-              title: "SEO & growth",
-              description: "Search, analytics and steady experiments so the site keeps earning after launch.",
+              title: "Google & Sichtbarkeit",
+              description: "Damit Sie gefunden werden: Google-Profil und lokale Suche.",
               tags: [
+                "Google",
                 "SEO",
-                "Analytics",
-                "A/B testing"
+                "Lokale Suche"
               ],
               icon: "growth"
             }
@@ -125,61 +125,61 @@ export default function HomePage() {
 
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
-          label="Selected work"
-          linkText="View project"
+          label="Projekte"
+          linkText="Ansehen"
           items={[
             {
-              name: "Vauclair",
-              category: "Watchmaker",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
               href: "#"
             },
             {
-              name: "Showroom 911",
-              category: "Car dealer",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
               href: "#"
             },
             {
-              name: "Weeby",
-              category: "Prebiotic soda",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
               href: "#"
             },
             {
-              name: "Funkel",
-              category: "Craft soda",
-              year: "2025",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
+              year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
               href: "#"
             },
             {
-              name: "Solenne",
-              category: "Seaside hotel",
-              year: "2025",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
+              year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
               href: "#"
             },
             {
-              name: "Keel",
-              category: "SaaS",
-              year: "2025",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
+              year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
               href: "#"
             },
             {
-              name: "Stack Shack",
-              category: "Burger joint",
-              year: "2025",
+              name: "[Projekt folgt]",
+              category: "[Café/Handwerk/etc]",
+              year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
               href: "#"
@@ -190,84 +190,72 @@ export default function HomePage() {
 
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
         <TestimonialDragCarousel
-          label="Kind words"
-          title="Clients, in their words"
-          description="Founders and teams on what changed once their new site went live."
+          label="Referenzen"
+          title="Kunden über uns"
+          description="Was unsere Kunden über die Zusammenarbeit mit uns sagen."
+          dragText="Ziehen"
           items={[
             {
-              quote: "Undertow understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
-              name: "Julien Moreau",
-              role: "Founder & CEO, Vauclair",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
+              quote: "[Kundenstimme folgt]",
+              name: "[Name]",
+              role: "[Betrieb]",
+              imageSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
+              imageAlt: "[Name]"
             },
             {
-              quote: "Our website finally feels like arriving at the villa. Direct bookings now outpace the agencies for the first time in our history.",
-              name: "Elena Rossi",
-              role: "Owner, Villa Solenne",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-woman-with-curly-hair-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
+              quote: "[Kundenstimme folgt]",
+              name: "[Name]",
+              role: "[Betrieb]",
+              imageSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
+              imageAlt: "[Name]"
             },
             {
-              quote: "They shipped a complex product site on schedule, with a level of craft our team still points to. Trial signups rose 34% in the first month.",
-              name: "Sophie Lang",
-              role: "Chief Operating Officer, Keel",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "Buyers used to browse us on their phone and then drive to a bigger dealer. Now they book a viewing from the car page. Showroom visits are up 41% since launch.",
-              name: "Marcus Hale",
-              role: "Managing Director, Showroom 911",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/side-view-smiley-man-working-desk-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "We came for a menu site and left with a brand. Online orders doubled in six weeks, and people tag the burgers with our new name on the wrapper.",
-              name: "Ava Brennan",
-              role: "Co-founder, Stack Shack",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
+              quote: "[Kundenstimme folgt]",
+              name: "[Name]",
+              role: "[Betrieb]",
+              imageSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231a1a24'/%3E%3Cpath d='M50 42a14 14 0 100-28 14 14 0 000 28zm0 8c-18.7 0-34 11.3-34 25v3h68v-3c0-13.7-15.3-25-34-25z' fill='%23333344'/%3E%3C/svg%3E",
+              imageAlt: "[Name]"
             }
           ]}
           cta={{
-            title: "Be our next story.",
-            text: "Tell us what you are building.",
-            button: "Start a project",
-            href: "#contact"
+            title: "Ihre Website als nächste Erfolgsgeschichte.",
+            text: "Sprechen Sie mit uns über Ihr Vorhaben.",
+            button: "Projekt starten",
+            href: "mailto:kontakt@frontside.digital"
           }}
-          dragText="Drag"
         />
       </div>
 
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>
         <ContactSpotlightRoom
-          label="Contact"
-          title="Contact us"
-          description="Tell us about the site you want people to fall into. We reply within one working day."
-          email="hello@undertow.studio"
+          label="Kontakt"
+          title="Lassen Sie uns reden"
+          description="Erzählen Sie uns, welche Website Sie sich wünschen. Wir melden uns innerhalb eines Werktags."
+          email="kontakt@frontside.digital"
           cta={{
-            text: "Start a project",
-            href: "mailto:hello@undertow.studio"
+            text: "Projekt starten",
+            href: "mailto:kontakt@frontside.digital"
           }}
+          contactPerson="Niklas Küpper"
+          phone="[NUMMER]"
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
-          roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
+          roomAlt="Ein modernes Webdesign Studio mit warmem Licht"
         />
+      </div>
+
+      <div id="footer" data-webild-section="Footer" data-section="footer">
+        <footer className="bg-black border-t border-white/10 text-white py-12 px-6 md:px-12">
+          <div className="mx-auto flex max-w-6xl flex-col md:flex-row items-center justify-between gap-6">
+            <div className="flex flex-col md:flex-row items-center gap-4">
+              <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontside Logo" className="h-6 w-auto object-contain" />
+              <span className="text-sm text-white/50">Augsburg · München</span>
+            </div>
+            <div className="flex items-center gap-6 text-sm text-white/60">
+              <a href="#" className="transition-colors hover:text-white">Impressum</a>
+              <a href="#" className="transition-colors hover:text-white">Datenschutz</a>
+            </div>
+          </div>
+        </footer>
       </div>
     </>
   );
