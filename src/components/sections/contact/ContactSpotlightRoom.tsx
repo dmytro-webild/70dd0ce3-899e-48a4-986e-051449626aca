@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { Instagram, Linkedin } from "lucide-react";
 import MarkerText from "@/components/kit/MarkerText";
 
 type ContactSpotlightRoomProps = {
@@ -9,6 +10,8 @@ type ContactSpotlightRoomProps = {
   cta: { text: string; href: string };
   roomSrc: string;
   roomAlt: string;
+  contactPerson?: string;
+  phone?: string;
 };
 
 const SPOT_FLOOR = 0.3;
@@ -16,7 +19,7 @@ const SPOT_STOPS = [0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1];
 const SPOT_FOLLOW = 0.16;
 const spotFactor = (t: number) => SPOT_FLOOR + (1 - SPOT_FLOOR) * Math.pow(1 - Math.min(1, t), 4);
 
-const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
+const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt, contactPerson, phone }: ContactSpotlightRoomProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -153,6 +156,23 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
             {email}
           </a>
         </div>
+        {(contactPerson || phone) && (
+          <div className="mt-4 flex flex-col items-center gap-3 text-sm text-white/70">
+            <p className="flex items-center gap-2">
+              {contactPerson && <span>{contactPerson}</span>}
+              {contactPerson && phone && <span>·</span>}
+              {phone && <span>{phone}</span>}
+            </p>
+            <div className="flex items-center gap-4 pt-1">
+              <a href="#" aria-label="Instagram" className="text-white/60 transition-colors hover:text-white">
+                <Instagram className="size-5" />
+              </a>
+              <a href="#" aria-label="LinkedIn" className="text-white/60 transition-colors hover:text-white">
+                <Linkedin className="size-5" />
+              </a>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
