@@ -367,11 +367,11 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
     <section aria-label={label} className="relative bg-black px-6 py-28 text-white md:px-12 md:py-40">
       <div className="mx-auto flex max-w-6xl flex-col gap-14 md:gap-20">
         <div className="flex flex-col gap-6 md:max-w-3xl">
-          <p className="text-xs uppercase tracking-[0.25em] text-white/50">{label}</p>
-          <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3rem,7vw,7rem)] leading-[0.9] tracking-tight">
+          <p className="text-xs uppercase tracking-[0.25em] text-white">{label}</p>
+          <MarkerText as="h2" className="text-white font-(family-name:--font-heading) text-[clamp(3rem,7vw,7rem)] leading-[0.9] tracking-tight">
             {title}
           </MarkerText>
-          <p className="max-w-xl text-base text-white/60 md:text-lg">{description}</p>
+          <p className="max-w-xl text-base text-white md:text-lg">{description}</p>
         </div>
 
         <div ref={gridRef} className="relative">
@@ -400,13 +400,13 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                 </div>
                 <div className="flex flex-1 flex-col gap-3 p-6 pt-0 md:p-8 md:pt-0">
                   <div className="flex items-baseline justify-between gap-4">
-                    <h3 className="font-(family-name:--font-heading) text-[clamp(2rem,3vw,2.75rem)] leading-[0.95] tracking-tight">{item.title}</h3>
-                    <p className="font-mono text-xs tracking-[0.2em] text-white/40">{String(i + 1).padStart(2, "0")}</p>
+                    <h3 className="font-(family-name:--font-heading) text-[clamp(2rem,3vw,2.75rem)] leading-[0.95] tracking-tight text-white">{item.title}</h3>
+                    <p className="font-mono text-xs tracking-[0.2em] text-white">{String(i + 1).padStart(2, "0")}</p>
                   </div>
-                  <p className="max-w-md text-sm text-white/60 md:text-base">{item.description}</p>
+                  <p className="max-w-md text-sm text-white md:text-base">{item.description}</p>
                   <div className="mt-auto flex flex-wrap gap-2 pt-2">
                     {item.tags.map((tag) => (
-                      <p key={tag} className="rounded-full border border-white/15 px-3 py-1 text-xs text-white/70">
+                      <p key={tag} className="rounded-full border border-white/20 px-3 py-1 text-xs text-white">
                         {tag}
                       </p>
                     ))}

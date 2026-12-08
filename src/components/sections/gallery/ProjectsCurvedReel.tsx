@@ -361,12 +361,12 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={hostRef} className="absolute inset-0" />
 
-        <p className="pointer-events-none absolute left-6 top-8 text-xs uppercase tracking-[0.25em] text-white/50 md:left-10 md:top-10">{label}</p>
+        <p className="pointer-events-none absolute left-6 top-8 text-xs uppercase tracking-[0.25em] text-white md:left-10 md:top-10">{label}</p>
 
         <ScrollRuler sectionRef={sectionRef} labels={rulerLabels} progressRef={progressRef} activeRef={activeRef} className="scroll-ruler--inline" />
 
         <div className="absolute inset-x-6 bottom-16 flex flex-col items-start gap-4 md:inset-x-auto md:bottom-auto md:left-[58%] md:top-1/2 md:-translate-y-1/2">
-          <p className="font-mono text-xs tracking-[0.2em] text-white/50">
+          <p className="font-mono text-xs tracking-[0.2em] text-white">
             {String(active + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
           </p>
           <div className="relative">
@@ -377,17 +377,17 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
                 animate={{ opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.3, ease: [0.25, 0.1, 0.25, 1] } }}
                 exit={{ opacity: 0, y: -6, filter: "blur(6px)", transition: { duration: 0.15, ease: [0.4, 0, 0.6, 1] } }}
               >
-                <MarkerText as="h2" duration={0.45} ease="power2.inOut" className="text-platinum min-h-[1em] font-(family-name:--font-heading) text-[clamp(3rem,6.5vw,6.5rem)] leading-[0.9] tracking-tight">
+                <MarkerText as="h2" duration={0.45} ease="power2.inOut" className="text-white min-h-[1em] font-(family-name:--font-heading) text-[clamp(3rem,6.5vw,6.5rem)] leading-[0.9] tracking-tight">
                   {project.name}
                 </MarkerText>
               </motion.div>
             </AnimatePresence>
           </div>
           <div className="flex flex-wrap gap-2">
-            <p className="rounded-full border border-white/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-white/75">
+            <p className="rounded-full border border-white/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-white">
               {project.category}
             </p>
-            <p className="rounded-full border border-white/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-white/75">
+            <p className="rounded-full border border-white/20 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.15em] text-white">
               {project.year}
             </p>
           </div>
