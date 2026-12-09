@@ -140,11 +140,11 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
       <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/70 to-transparent" />
 
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 pt-[14vh] text-center">
-        <p className="text-xs uppercase tracking-[0.25em] text-white">{label}</p>
-        <MarkerText as="h2" className="text-white font-(family-name:--font-heading) text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight">
+        <p className="text-xs uppercase tracking-[0.25em] text-white/60">{label}</p>
+        <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight">
           {title}
         </MarkerText>
-        <p className="max-w-lg text-base text-white md:text-lg">{description}</p>
+        <p className="max-w-lg text-base text-white/70 md:text-lg">{description}</p>
         <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
           <a href={cta.href} className="rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04]">
             {cta.text}
@@ -157,17 +157,17 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
           </a>
         </div>
         {(contactPerson || phone) && (
-          <div className="mt-4 flex flex-col items-center gap-3 text-sm text-white font-medium">
+          <div className="mt-4 flex flex-col items-center gap-3 text-sm text-white/70">
             <p className="flex items-center gap-2">
               {contactPerson && <span>{contactPerson}</span>}
               {contactPerson && phone && <span>·</span>}
               {phone && <span>{phone}</span>}
             </p>
             <div className="flex items-center gap-4 pt-1">
-              <a href="#" aria-label="Instagram" className="text-white transition-opacity hover:opacity-80">
+              <a href="#" aria-label="Instagram" className="text-white/60 transition-colors hover:text-white">
                 <Instagram className="size-5" />
               </a>
-              <a href="#" aria-label="LinkedIn" className="text-white transition-opacity hover:opacity-80">
+              <a href="#" aria-label="LinkedIn" className="text-white/60 transition-colors hover:text-white">
                 <Linkedin className="size-5" />
               </a>
             </div>

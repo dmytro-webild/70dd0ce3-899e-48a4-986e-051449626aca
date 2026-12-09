@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -14,7 +15,7 @@
   --background-accent: #2f7bff;
 
   --background: #020206;
-  --foreground: #ffffff;
+  --foreground: #f4f2ee;
   --card: #0c0c12;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -38,9 +39,9 @@
   --tint-2: #adaca7;
   --tint-3: #cecdc9;
 
-  --font-heading: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-label: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Instrument Serif", Georgia, Helvetica, Arial, sans-serif;
+  --font-body: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-label: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.01em;
   --heading-leading: 1.08;
@@ -350,12 +351,11 @@ footer[data-section="footer"] > div {
   pointer-events: none;
 }
 
-/* Solid white lettering for the main headings */
+/* Platinum gradient lettering for the main headings; applied per split line so each line keeps the sheen */
 .text-platinum,
 .text-platinum .highlight-marker-line {
-  background-image: none !important;
-  -webkit-background-clip: border-box !important;
-  background-clip: border-box !important;
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
+  background-image: linear-gradient(100deg, #9a9ea5 0%, #f4f4f5 30%, #ffffff 45%, #c9ccd1 62%, #eeeff0 80%, #a3a7ad 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
