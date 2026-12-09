@@ -113,40 +113,40 @@ export default function HomePage() {
               name: "Projekt folgt",
               category: "Café",
               year: "2026",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-white-photo-mall_250224-119.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4#_wi=1",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
               href: "#"
             },
             {
               name: "Projekt folgt",
               category: "Restaurant",
               year: "2026",
-              imageSrc: "https://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6601984/6601984-hd_1280_720_30fps.mp4#_wi=1",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
               href: "#"
             },
             {
               name: "Projekt folgt",
               category: "Einzelhandel",
               year: "2026",
-              imageSrc: "https://img.b2bpic.net/free-photo/summer-holiday_53876-31164.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4#_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
               href: "#"
             },
             {
               name: "Projekt folgt",
               category: "Dienstleister",
               year: "2026",
-              imageSrc: "https://img.b2bpic.net/free-photo/nutrition-facts-comparison-food-dietery_53876-124887.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6601984/6601984-hd_1280_720_30fps.mp4#_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
               href: "#"
             },
             {
               name: "Projekt folgt",
               category: "E-Commerce",
               year: "2026",
-              imageSrc: "https://img.b2bpic.net/free-photo/smart-phone-gift-wooden-background_93675-131499.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4#_wi=3",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
               href: "#"
             }
           ]}
@@ -163,22 +163,22 @@ export default function HomePage() {
               quote: "Unsere neue Website sieht fantastisch aus und lädt extrem schnell. Wir bekommen durchweg positives Feedback von unseren Gästen.",
               name: "Markus Weber",
               role: "Inhaber, Cafe & Bistro",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-businesswoman-her-own-cafe-manager-standing-near-entrance-inviting-you_1258-198994.jpg",
-              imageAlt: "Portrait of young businesswoman in her own cafe manager standing near entrance and inviting you"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-asian-girl-barista-giving-out-order-cafe-inviting-guest-pick-up-takeaway-o_1258-138307.jpg",
+              imageAlt: "Portrait of smiling asian girl barista giving out order in cafe inviting guest to pick up takeaway o"
             },
             {
               quote: "Vom ersten Konzept bis zur Fertigstellung eine professionelle und reibungslose Zusammenarbeit. Sehr zu empfehlen!",
               name: "Elena Rossi",
               role: "Geschäftsführerin, Mode Boutique",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-woman-working-laptop_23-2148352509.jpg",
-              imageAlt: "Beautiful woman working on laptop"
+              imageSrc: "https://img.b2bpic.net/free-photo/vertical-portrait-successful-goodlooking-young-professional-headhunter-female-entrepreneur-office-worker-beige-blazer-look-away-cross-hands-chest-confident-manage-own-business_197531-30576.jpg",
+              imageAlt: "Vertical portrait of successful goodlooking young professional headhunter female entrepreneur or office worker in beige "
             },
             {
               quote: "Der Online-Auftritt hat unsere Erwartungen übertroffen. Kunden finden sich sofort zurecht und fragen direkt an.",
               name: "Thomas Schmidt",
               role: "Geschäftsführer, Handwerksbetrieb",
-              imageSrc: "https://img.b2bpic.net/free-photo/it-was-pleasure-doing-business-with-you-colleague_637285-11018.jpg",
-              imageAlt: "It was pleasure doing a business with you colleague"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-confident-businessman-wearing-glasses_158595-5356.jpg",
+              imageAlt: "Portrait young, confident businessman wearing glasses"
             }
           ]}
           cta={{
