@@ -113,8 +113,8 @@ export default function HomePage() {
               name: "Projekt folgt",
               category: "Café",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-wood-kitchen-bar-with-elegant-lighting-decor-generated-by-ai_188544-40668.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/joes-coffee.mp4",
               href: "#"
             },
             {
@@ -160,25 +160,25 @@ export default function HomePage() {
           description="Erfahren Sie, was unsere Kunden über die Zusammenarbeit mit Frontsite sagen."
           items={[
             {
-              quote: "Unsere neue Website sieht fantastisch aus und lädt extrem schnell. Wir bekommen durchweg positives Feedback von unseren Gästen.",
-              name: "Markus Weber",
-              role: "Inhaber, Cafe & Bistro",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-asian-girl-barista-giving-out-order-cafe-inviting-guest-pick-up-takeaway-o_1258-138307.jpg",
-              imageAlt: "Portrait of smiling asian girl barista giving out order in cafe inviting guest to pick up takeaway o"
+              quote: "Hier steht in Kürze das Feedback Ihres Kunden über die Zusammenarbeit und das neue Ergebnis.",
+              name: "Vorname Nachname",
+              role: "Position, Unternehmen",
+              imageSrc: "https://img.b2bpic.net/free-photo/unknown-man-posing-with-blue-background-side-view_23-2149417618.jpg",
+              imageAlt: "Unknown man posing with blue background side view"
             },
             {
-              quote: "Vom ersten Konzept bis zur Fertigstellung eine professionelle und reibungslose Zusammenarbeit. Sehr zu empfehlen!",
-              name: "Elena Rossi",
-              role: "Geschäftsführerin, Mode Boutique",
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-portrait-successful-goodlooking-young-professional-headhunter-female-entrepreneur-office-worker-beige-blazer-look-away-cross-hands-chest-confident-manage-own-business_197531-30576.jpg",
-              imageAlt: "Vertical portrait of successful goodlooking young professional headhunter female entrepreneur or office worker in beige "
+              quote: "Platzhalter für eine echte Kundenstimme. Zeigen Sie hier, wie Zufriedenheit und Erfolg Ihrer Kunden aussehen.",
+              name: "Vorname Nachname",
+              role: "Position, Unternehmen",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-handsome-man-orange-background_23-2149019985.jpg",
+              imageAlt: "Portrait of handsome man over orange background"
             },
             {
-              quote: "Der Online-Auftritt hat unsere Erwartungen übertroffen. Kunden finden sich sofort zurecht und fragen direkt an.",
-              name: "Thomas Schmidt",
-              role: "Geschäftsführer, Handwerksbetrieb",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-confident-businessman-wearing-glasses_158595-5356.jpg",
-              imageAlt: "Portrait young, confident businessman wearing glasses"
+              quote: "Vorlage für Kundenfeedback: Bereit für echte Zitate, Erfahrungsberichte und Bewertungen Ihrer Kunden.",
+              name: "Vorname Nachname",
+              role: "Position, Unternehmen",
+              imageSrc: "https://img.b2bpic.net/free-photo/classic-portrait-silhouette-couple_23-2149707019.jpg",
+              imageAlt: "Classic portrait silhouette of couple"
             }
           ]}
           cta={{
