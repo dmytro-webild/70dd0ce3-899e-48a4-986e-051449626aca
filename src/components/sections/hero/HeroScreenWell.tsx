@@ -40,25 +40,27 @@ function makeFloorTexture() {
   const c = size / 2;
 
   const base = ctx.createRadialGradient(c, c, 0, c, c, c);
-  base.addColorStop(0, "#121212");
-  base.addColorStop(1, "#050505");
+  base.addColorStop(0, "#141414");
+  base.addColorStop(0.7, "#080808");
+  base.addColorStop(1, "#000000");
   ctx.fillStyle = base;
   ctx.fillRect(0, 0, size, size);
 
-  const pool = ctx.createRadialGradient(c, c, 0, c, c, c * 0.72);
-  pool.addColorStop(0, "rgba(236,234,228,0.2)");
-  pool.addColorStop(0.55, "rgba(200,200,198,0.07)");
-  pool.addColorStop(1, "rgba(200,200,198,0)");
+  const pool = ctx.createRadialGradient(c, c, 0, c, c, c * 0.95);
+  pool.addColorStop(0, "rgba(236,234,228,0.25)");
+  pool.addColorStop(0.45, "rgba(200,200,198,0.12)");
+  pool.addColorStop(0.8, "rgba(200,200,198,0.04)");
+  pool.addColorStop(1, "rgba(0,0,0,0)");
   ctx.fillStyle = pool;
   ctx.fillRect(0, 0, size, size);
 
-  [0.22, 0.34, 0.5, 0.68, 0.86].forEach((r, i) => {
-    const lead = i === 2;
+  [0.15, 0.28, 0.42, 0.58, 0.75, 0.9].forEach((r, i) => {
+    const lead = i === 3;
     const ring = ctx.createLinearGradient(c - c * r, c - c * r, c + c * r, c + c * r);
-    ring.addColorStop(0, lead ? "rgba(255,255,255,0.85)" : "rgba(220,220,218,0.16)");
-    ring.addColorStop(0.45, lead ? "rgba(150,150,152,0.6)" : "rgba(160,160,160,0.08)");
-    ring.addColorStop(0.7, lead ? "rgba(246,240,228,0.9)" : "rgba(220,220,218,0.16)");
-    ring.addColorStop(1, lead ? "rgba(130,130,132,0.55)" : "rgba(150,150,150,0.08)");
+    ring.addColorStop(0, lead ? "rgba(255,255,255,0.85)" : "rgba(220,220,218,0.18)");
+    ring.addColorStop(0.45, lead ? "rgba(150,150,152,0.6)" : "rgba(160,160,160,0.1)");
+    ring.addColorStop(0.7, lead ? "rgba(246,240,228,0.9)" : "rgba(220,220,218,0.18)");
+    ring.addColorStop(1, lead ? "rgba(130,130,132,0.55)" : "rgba(150,150,150,0.1)");
     ctx.beginPath();
     ctx.arc(c, c, c * r, 0, Math.PI * 2);
     ctx.strokeStyle = ring;
@@ -243,7 +245,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
 
     const floorTexture = makeFloorTexture();
     const floor = new THREE.Mesh(
-      new THREE.CircleGeometry(RADIUS + 0.05, 64),
+      new THREE.CircleGeometry(RADIUS * 4, 64),
       new THREE.MeshBasicMaterial({ map: floorTexture, fog: false, depthTest: false })
     );
     floor.rotation.x = -Math.PI / 2;
