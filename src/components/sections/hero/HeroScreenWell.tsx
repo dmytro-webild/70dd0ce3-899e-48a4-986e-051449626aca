@@ -198,8 +198,8 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
 
     const isMobile = window.innerWidth < 768;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const perRing = isMobile ? 9 : 12;
-    const ringCount = isMobile ? 12 : 15;
+    const perRing = isMobile ? 8 : 12;
+    const ringCount = isMobile ? 10 : 15;
 
     const slotAngle = (Math.PI * 2) / perRing;
     const panelW = RADIUS * slotAngle * FILL;
@@ -252,7 +252,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
     scene.add(floor);
 
     const logoY = floorY + 1.6;
-    const logoGeometry = makeLogoGeometry(isMobile ? 10000 : 18000, RADIUS * 0.95);
+    const logoGeometry = makeLogoGeometry(isMobile ? 6000 : 18000, RADIUS * 0.95);
     const logoHome = (logoGeometry.attributes.position.array as Float32Array).slice();
     const logoCloud = new BeadCloud(
       logoHome,
@@ -304,7 +304,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         video.muted = true;
         video.loop = true;
         video.playsInline = true;
-        video.preload = "auto";
+        video.preload = isMobile ? "metadata" : "auto";
         video.crossOrigin = "anonymous";
         video.currentTime = Math.random() * 4;
         videos.push(video);
@@ -692,20 +692,20 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,2,6,0.75)_100%)]" />
 
         <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center">
-          <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontside Logo" className="h-8 md:h-10 w-auto object-contain" />
+          <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontsite Logo" className="h-8 md:h-10 w-auto object-contain" />
           <div className="h-px w-[min(12rem,50vw)] overflow-hidden bg-white/15">
-            <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-white/80" />
+            <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-white" />
           </div>
         </div>
 
         <div ref={hudRef} className="pointer-events-none invisible absolute inset-x-0 top-0 flex opacity-0 items-start p-6 md:p-8 text-white">
-          <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontside Logo" className="h-6 md:h-7 w-auto object-contain" />
+          <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontsite Logo" className="h-6 md:h-7 w-auto object-contain" />
         </div>
 
         <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white">
-          <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
-          <p className="max-w-md text-base text-white/70 md:text-lg">{intro.description}</p>
-          <p className="absolute inset-x-0 bottom-10 text-xs uppercase tracking-[0.25em] text-white/50 md:static md:mt-6">{scrollHint}</p>
+          <MarkerText as="h1" trigger="manual" className="text-white font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
+          <p className="max-w-md text-base text-white md:text-lg">{intro.description}</p>
+          <p className="absolute inset-x-0 bottom-10 text-xs uppercase tracking-[0.25em] text-white md:static md:mt-6">{scrollHint}</p>
         </div>
 
         {chapters.map((chapter, i) => (
@@ -715,7 +715,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
               chapterRefs.current[i] = el;
             }}
             className={
-              "pointer-events-none invisible absolute flex max-w-sm flex-col gap-3 text-white opacity-0 " +
+              "pointer-events-none invisible absolute flex max-w-md md:max-w-xl flex-col gap-3 text-white opacity-0 " +
               (chapter.align === "left"
                 ? "bottom-10 left-6 md:bottom-14 md:left-10"
                 : chapter.align === "right"
@@ -723,20 +723,20 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
                   : "inset-0 m-auto h-fit items-center text-center")
             }
           >
-            <p className="text-xs uppercase tracking-[0.2em] text-white/50">{chapter.index}</p>
-            <MarkerText as="h2" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(2rem,3.6vw,3.25rem)] leading-[0.95] tracking-tight [filter:drop-shadow(0_6px_28px_rgba(0,0,0,0.7))]">
+            <p className="text-xs uppercase tracking-[0.2em] text-white">{chapter.index}</p>
+            <MarkerText as="h2" trigger="manual" className="text-white font-(family-name:--font-heading) text-[clamp(2rem,3.6vw,3.25rem)] leading-[0.95] tracking-tight [filter:drop-shadow(0_6px_28px_rgba(0,0,0,0.7))]">
               {chapter.title}
             </MarkerText>
-            {chapter.description && <p className="text-sm text-white/70 md:text-base">{chapter.description}</p>}
+            {chapter.description && <p className="text-sm text-white md:text-base">{chapter.description}</p>}
           </div>
         ))}
 
         <div ref={hintRef} className="pointer-events-none invisible absolute inset-x-0 bottom-10 flex justify-center opacity-0 md:bottom-14">
-          <p className="relative px-6 py-3 font-mono text-xs uppercase tracking-[0.2em] text-white/80">
-            <span className="absolute left-0 top-0 size-3 border-l border-t border-white/70" />
-            <span className="absolute right-0 top-0 size-3 border-r border-t border-white/70" />
-            <span className="absolute bottom-0 left-0 size-3 border-b border-l border-white/70" />
-            <span className="absolute bottom-0 right-0 size-3 border-b border-r border-white/70" />
+          <p className="relative px-6 py-3 font-mono text-xs uppercase tracking-[0.2em] text-white">
+            <span className="absolute left-0 top-0 size-3 border-l border-t border-white" />
+            <span className="absolute right-0 top-0 size-3 border-r border-t border-white" />
+            <span className="absolute bottom-0 left-0 size-3 border-b border-l border-white" />
+            <span className="absolute bottom-0 right-0 size-3 border-b border-r border-white" />
             {interactionHint}
           </p>
         </div>
