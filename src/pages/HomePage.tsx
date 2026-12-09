@@ -1,7 +1,7 @@
+import { Link } from "react-router-dom";
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
-import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
 
 export default function HomePage() {
@@ -29,7 +29,7 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Frontsite",
-            description: "Ein Webdesign-Studio aus Augsburg."
+            description: "Ein Webdesign-Studio aus Augsburg. Wir bauen Websites, die Ihre Kunden in den Bann ziehen."
           }}
           chapters={[
             {
@@ -72,31 +72,50 @@ export default function HomePage() {
             {
               title: "Webdesign",
               description: "Websites, die nach Ihnen aussehen. Layout, Animation und Texte aus einer Hand.",
-              tags: [],
+              tags: [
+                "Design",
+                "Animation"
+              ],
               icon: "browser"
             },
             {
               title: "Umsetzung",
               description: "Schnell online, sauber gebaut, auf jedem Gerät flüssig.",
-              tags: [],
+              tags: [
+                "Mobil",
+                "Für jedes Gerät",
+                "Pflege"
+              ],
               icon: "code"
             },
             {
               title: "Logo & Auftritt",
               description: "Logo, Farben und Schrift, damit Ihr Betrieb überall gleich aussieht.",
-              tags: [],
+              tags: [
+                "Logo",
+                "Farben",
+                "Schrift"
+              ],
               icon: "nib"
             },
             {
               title: "Domain & Hosting",
               description: "Domain, Hosting und E-Mail – wir richten alles ein.",
-              tags: [],
+              tags: [
+                "Domain",
+                "Hosting",
+                "E-Mail"
+              ],
               icon: "bag"
             },
             {
               title: "Google & Sichtbarkeit",
               description: "Damit Sie gefunden werden: Google-Profil und lokale Suche.",
-              tags: [],
+              tags: [
+                "Google",
+                "SEO",
+                "Lokale Suche"
+              ],
               icon: "growth"
             }
           ]}
@@ -110,26 +129,18 @@ export default function HomePage() {
           items={[
             {
               name: "Projekt folgt",
-              category: "Café",
+              category: "Handwerk",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg?_wi=1",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
               href: "#"
             },
             {
               name: "Projekt folgt",
-              category: "Restaurant",
+              category: "Gastronomie",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg?_wi=1",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
-              href: "#"
-            },
-            {
-              name: "Projekt folgt",
-              category: "Einzelhandel",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
               href: "#"
             },
             {
@@ -147,37 +158,32 @@ export default function HomePage() {
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
               href: "#"
-            }
-          ]}
-        />
-      </div>
-
-      <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial" data-scene>
-        <TestimonialDragCarousel
-          label="Kundenreferenzen"
-          title="Was unsere Kunden sagen"
-          description="Erfahrungen und Feedback aus der Zusammenarbeit."
-          items={[
-            {
-              quote: "Platzhalter für Kundenreferenz.",
-              name: "[Kundenname]",
-              role: "[Unternehmen]",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg?_wi=2"
             },
             {
-              quote: "Platzhalter für Kundenreferenz.",
-              name: "[Kundenname]",
-              role: "[Unternehmen]",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg?_wi=2"
+              name: "Projekt folgt",
+              category: "Café",
+              year: "2026",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
+              href: "#"
+            },
+            {
+              name: "Projekt folgt",
+              category: "Einzelhandel",
+              year: "2026",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
+              href: "#"
+            },
+            {
+              name: "Projekt folgt",
+              category: "Restaurant",
+              year: "2026",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
+              href: "#"
             }
           ]}
-          cta={{
-            title: "Ihre Website hier?",
-            text: "Lassen Sie uns gemeinsam Ihr Projekt umsetzen.",
-            button: "Projekt starten",
-            href: "mailto:kontakt@frontsite.me"
-          }}
-          dragText="Ziehen"
         />
       </div>
 
@@ -191,9 +197,26 @@ export default function HomePage() {
             text: "Projekt starten",
             href: "mailto:kontakt@frontsite.me"
           }}
+          contactPerson="Niklas Küpper"
+          phone="+49 176 70044927"
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="Ein modernes Webdesign Studio mit warmem Licht"
         />
+      </div>
+
+      <div id="footer" data-webild-section="Footer" data-section="footer">
+        <footer className="bg-black border-t border-white/10 text-white py-12 px-6 md:px-12">
+          <div className="mx-auto flex max-w-6xl flex-col md:flex-row items-center justify-between gap-6">
+            <div className="flex flex-col md:flex-row items-center gap-4">
+              <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontsite Logo" className="h-6 w-auto object-contain" />
+              <span className="text-sm text-white">Augsburg · München</span>
+            </div>
+            <div className="flex items-center gap-6 text-sm text-white">
+              <Link to="/impressum" className="transition-opacity hover:opacity-80">Impressum</Link>
+              <Link to="/datenschutz" className="transition-opacity hover:opacity-80">Datenschutz</Link>
+            </div>
+          </div>
+        </footer>
       </div>
     </>
   );
