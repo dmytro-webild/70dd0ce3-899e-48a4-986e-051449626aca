@@ -17,7 +17,7 @@ type ServicesParticleBentoProps = {
 };
 
 const ease = [0.22, 1, 0.36, 1] as const;
-const SPANS = ["md:col-span-4", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
+const SPANS = ["md:col-span-3", "md:col-span-3", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
 
 const DRAW: Record<ServiceIcon, (ctx: CanvasRenderingContext2D) => void> = {
   browser: (ctx) => {
@@ -394,7 +394,7 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                   ref={(el) => {
                     slotRefs.current[i] = el;
                   }}
-                  className={"relative w-full " + (i === 0 ? "aspect-[16/8]" : "aspect-[16/11]")}
+                  className="relative w-full aspect-[16/11]"
                 >
                   <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.08)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
                 </div>
@@ -404,13 +404,6 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                     <p className="font-mono text-xs tracking-[0.2em] text-white">{String(i + 1).padStart(2, "0")}</p>
                   </div>
                   <p className="max-w-md text-sm text-white md:text-base">{item.description}</p>
-                  <div className="mt-auto flex flex-wrap gap-2 pt-2">
-                    {item.tags.map((tag) => (
-                      <p key={tag} className="rounded-full border border-white/20 px-3 py-1 text-xs text-white">
-                        {tag}
-                      </p>
-                    ))}
-                  </div>
                 </div>
               </motion.li>
             ))}
