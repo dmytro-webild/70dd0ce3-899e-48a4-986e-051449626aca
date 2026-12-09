@@ -691,8 +691,11 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
 
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,2,6,0.75)_100%)]" />
 
-        <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center bg-black">
+        <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center">
           <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontsite Logo" className="h-8 md:h-10 w-auto object-contain" />
+          <div className="h-px w-[min(12rem,50vw)] overflow-hidden bg-white/15">
+            <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-white" />
+          </div>
         </div>
 
         <div ref={hudRef} className="pointer-events-none invisible absolute inset-x-0 top-0 flex opacity-0 items-start p-6 md:p-8 text-white">
