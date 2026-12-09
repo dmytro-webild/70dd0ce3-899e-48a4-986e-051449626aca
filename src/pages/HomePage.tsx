@@ -114,7 +114,7 @@ export default function HomePage() {
               category: "Café",
               year: "2026",
               imageSrc: "https://img.b2bpic.net/free-photo/black-white-photo-mall_250224-119.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4",
+              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4#_wi=1",
               href: "#"
             },
             {
@@ -122,7 +122,7 @@ export default function HomePage() {
               category: "Restaurant",
               year: "2026",
               imageSrc: "https://img.b2bpic.net/free-photo/elegant-cozy-office-lifestyle_23-2149636247.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6601984/6601984-hd_1280_720_30fps.mp4",
+              videoSrc: "https://videos.pexels.com/video-files/6601984/6601984-hd_1280_720_30fps.mp4#_wi=1",
               href: "#"
             },
             {
@@ -130,7 +130,7 @@ export default function HomePage() {
               category: "Einzelhandel",
               year: "2026",
               imageSrc: "https://img.b2bpic.net/free-photo/summer-holiday_53876-31164.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4",
+              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4#_wi=2",
               href: "#"
             },
             {
@@ -138,7 +138,7 @@ export default function HomePage() {
               category: "Dienstleister",
               year: "2026",
               imageSrc: "https://img.b2bpic.net/free-photo/nutrition-facts-comparison-food-dietery_53876-124887.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6601984/6601984-hd_1280_720_30fps.mp4",
+              videoSrc: "https://videos.pexels.com/video-files/6601984/6601984-hd_1280_720_30fps.mp4#_wi=2",
               href: "#"
             },
             {
@@ -146,7 +146,7 @@ export default function HomePage() {
               category: "E-Commerce",
               year: "2026",
               imageSrc: "https://img.b2bpic.net/free-photo/smart-phone-gift-wooden-background_93675-131499.jpg",
-              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4",
+              videoSrc: "https://videos.pexels.com/video-files/6683939/6683939-hd_1280_720_25fps.mp4#_wi=3",
               href: "#"
             }
           ]}
