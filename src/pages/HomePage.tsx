@@ -163,22 +163,22 @@ export default function HomePage() {
               quote: "Unsere neue Website sieht fantastisch aus und lädt extrem schnell. Wir bekommen durchweg positives Feedback von unseren Gästen.",
               name: "Markus Weber",
               role: "Inhaber, Cafe & Bistro",
-              imageSrc: "photo://portrait of a cheerful cafe owner smiling",
-              imageAlt: "Markus Weber"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-asian-girl-barista-giving-out-order-cafe-inviting-guest-pick-up-takeaway-o_1258-138307.jpg",
+              imageAlt: "Portrait of smiling asian girl barista giving out order in cafe inviting guest to pick up takeaway o"
             },
             {
               quote: "Vom ersten Konzept bis zur Fertigstellung eine professionelle und reibungslose Zusammenarbeit. Sehr zu empfehlen!",
               name: "Elena Rossi",
               role: "Geschäftsführerin, Mode Boutique",
-              imageSrc: "photo://portrait of a confident female entrepreneur",
-              imageAlt: "Elena Rossi"
+              imageSrc: "https://img.b2bpic.net/free-photo/vertical-portrait-successful-goodlooking-young-professional-headhunter-female-entrepreneur-office-worker-beige-blazer-look-away-cross-hands-chest-confident-manage-own-business_197531-30576.jpg",
+              imageAlt: "Vertical portrait of successful goodlooking young professional headhunter female entrepreneur or office worker in beige "
             },
             {
               quote: "Der Online-Auftritt hat unsere Erwartungen übertroffen. Kunden finden sich sofort zurecht und fragen direkt an.",
               name: "Thomas Schmidt",
               role: "Geschäftsführer, Handwerksbetrieb",
-              imageSrc: "photo://portrait of a modern business owner",
-              imageAlt: "Thomas Schmidt"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-young-confident-businessman-wearing-glasses_158595-5356.jpg",
+              imageAlt: "Portrait young, confident businessman wearing glasses"
             }
           ]}
           cta={{
