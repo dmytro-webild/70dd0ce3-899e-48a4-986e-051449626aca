@@ -113,7 +113,7 @@ export default function HomePage() {
               name: "Projekt folgt",
               category: "Café",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/joes-coffee.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-wood-kitchen-bar-with-elegant-lighting-decor-generated-by-ai_188544-40668.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/joes-coffee.mp4",
               href: "#"
             },
@@ -163,22 +163,22 @@ export default function HomePage() {
               quote: "Hier steht in Kürze das Feedback Ihres Kunden über die Zusammenarbeit und das neue Ergebnis.",
               name: "Vorname Nachname",
               role: "Position, Unternehmen",
-              imageSrc: "photo://user profile avatar placeholder silhouette portrait",
-              imageAlt: "Platzhalter Profilbild"
+              imageSrc: "https://img.b2bpic.net/free-photo/unknown-man-posing-with-blue-background-side-view_23-2149417618.jpg",
+              imageAlt: "Unknown man posing with blue background side view"
             },
             {
               quote: "Platzhalter für eine echte Kundenstimme. Zeigen Sie hier, wie Zufriedenheit und Erfolg Ihrer Kunden aussehen.",
               name: "Vorname Nachname",
               role: "Position, Unternehmen",
-              imageSrc: "photo://user profile avatar placeholder silhouette portrait",
-              imageAlt: "Platzhalter Profilbild"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-handsome-man-orange-background_23-2149019985.jpg",
+              imageAlt: "Portrait of handsome man over orange background"
             },
             {
               quote: "Vorlage für Kundenfeedback: Bereit für echte Zitate, Erfahrungsberichte und Bewertungen Ihrer Kunden.",
               name: "Vorname Nachname",
               role: "Position, Unternehmen",
-              imageSrc: "photo://user profile avatar placeholder silhouette portrait",
-              imageAlt: "Platzhalter Profilbild"
+              imageSrc: "https://img.b2bpic.net/free-photo/classic-portrait-silhouette-couple_23-2149707019.jpg",
+              imageAlt: "Classic portrait silhouette of couple"
             }
           ]}
           cta={{
