@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
 import { Instagram, Linkedin } from "lucide-react";
 import MarkerText from "@/components/kit/MarkerText";
 
@@ -20,7 +19,7 @@ const SPOT_STOPS = [0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1];
 const SPOT_FOLLOW = 0.16;
 const spotFactor = (t: number) => SPOT_FLOOR + (1 - SPOT_FLOOR) * Math.pow(1 - Math.min(1, t), 4);
 
-const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
+const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt, contactPerson, phone }: ContactSpotlightRoomProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -103,8 +102,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
         const s = Math.max(width / room.naturalWidth, height / room.naturalHeight);
         const w = room.naturalWidth * s;
         const h = room.naturalHeight * s;
-        const y = Math.min(0, height - h);
-        ctx.drawImage(room, (width - w) / 2, y, w, h);
+        ctx.drawImage(room, (width - w) / 2, (height - h) / 2, w, h);
       }
 
       if (spotOn) {
@@ -137,11 +135,11 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
   }, [roomSrc]);
 
   return (
-    <section ref={sectionRef} className="relative h-svh min-h-[44rem] w-full overflow-hidden bg-black text-white flex flex-col justify-between" aria-label={label}>
+    <section ref={sectionRef} className="relative h-svh min-h-[40rem] w-full overflow-hidden bg-black text-white" aria-label={label}>
       <canvas ref={canvasRef} role="img" aria-label={roomAlt} className="absolute inset-0 size-full" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/70 to-transparent" />
 
-      <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 pt-[12vh] md:pt-[14vh] text-center">
+      <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 pt-[14vh] text-center">
         <p className="text-xs uppercase tracking-[0.25em] text-white">{label}</p>
         <MarkerText as="h2" className="text-white font-(family-name:--font-heading) text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight">
           {title}
@@ -158,28 +156,24 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
             {email}
           </a>
         </div>
-        <div className="mt-4 flex items-center justify-center gap-4">
-          <a href="#" aria-label="Instagram" className="text-white transition-opacity hover:opacity-80">
-            <Instagram className="size-5" />
-          </a>
-          <a href="#" aria-label="LinkedIn" className="text-white transition-opacity hover:opacity-80">
-            <Linkedin className="size-5" />
-          </a>
-        </div>
+        {(contactPerson || phone) && (
+          <div className="mt-4 flex flex-col items-center gap-3 text-sm text-white font-medium">
+            <p className="flex items-center gap-2">
+              {contactPerson && <span>{contactPerson}</span>}
+              {contactPerson && phone && <span>·</span>}
+              {phone && <span>{phone}</span>}
+            </p>
+            <div className="flex items-center gap-4 pt-1">
+              <a href="#" aria-label="Instagram" className="text-white transition-opacity hover:opacity-80">
+                <Instagram className="size-5" />
+              </a>
+              <a href="#" aria-label="LinkedIn" className="text-white transition-opacity hover:opacity-80">
+                <Linkedin className="size-5" />
+              </a>
+            </div>
+          </div>
+        )}
       </div>
-
-      <footer className="relative z-10 border-t border-white/10 bg-black/40 backdrop-blur-md text-white py-6 px-6 md:px-12 mt-auto">
-        <div className="mx-auto flex max-w-6xl flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col md:flex-row items-center gap-4">
-            <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontsite Logo" className="h-6 w-auto object-contain" />
-            <span className="text-sm text-white/90">Augsburg · München</span>
-          </div>
-          <div className="flex items-center gap-6 text-sm text-white/90">
-            <Link to="/impressum" className="transition-opacity hover:opacity-80">Impressum</Link>
-            <Link to="/datenschutz" className="transition-opacity hover:opacity-80">Datenschutz</Link>
-          </div>
-        </div>
-      </footer>
     </section>
   );
 };
