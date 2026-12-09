@@ -100,7 +100,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
         const s = Math.max(width / room.naturalWidth, height / room.naturalHeight);
         const w = room.naturalWidth * s;
         const h = room.naturalHeight * s;
-        ctx.drawImage(room, (width - w) / 2, (height - h) / 2, w, h);
+        ctx.drawImage(room, (width - w) / 2, Math.max(height - h, (height - h) * 0.75), w, h);
       }
 
       if (spotOn) {
@@ -136,6 +136,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
     <section ref={sectionRef} className="relative h-svh min-h-[40rem] w-full overflow-hidden bg-black text-white" aria-label={label}>
       <canvas ref={canvasRef} role="img" aria-label={roomAlt} className="absolute inset-0 size-full" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black via-black/40 to-transparent" />
 
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 pt-[14vh] text-center">
         <p className="text-xs uppercase tracking-[0.25em] text-white">{label}</p>
