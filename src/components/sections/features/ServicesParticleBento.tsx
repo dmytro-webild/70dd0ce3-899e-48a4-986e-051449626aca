@@ -386,7 +386,7 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                 viewport={{ once: true, margin: "-5%" }}
                 transition={{ duration: 0.9, ease, delay: (i % 3) * 0.08 }}
                 className={
-                  "group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition-colors duration-500 hover:border-white/25 hover:bg-white/[0.05] " +
+                  "group relative flex flex-col justify-between min-h-[340px] md:min-h-[360px] overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition-colors duration-500 hover:border-white/25 hover:bg-white/[0.05] " +
                   SPANS[i % SPANS.length]
                 }
               >
@@ -394,11 +394,11 @@ const ServicesParticleBento = ({ label, title, description, items }: ServicesPar
                   ref={(el) => {
                     slotRefs.current[i] = el;
                   }}
-                  className="relative w-full aspect-[16/11]"
+                  className="relative w-full h-44 md:h-48"
                 >
                   <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.08)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
                 </div>
-                <div className="flex flex-1 flex-col gap-3 p-6 pt-0 md:p-8 md:pt-0">
+                <div className="flex flex-1 flex-col justify-between gap-3 p-6 pt-0 md:p-8 md:pt-0">
                   <div className="flex items-baseline justify-between gap-4">
                     <h3 className="font-(family-name:--font-heading) text-[clamp(2rem,3vw,2.75rem)] leading-[0.95] tracking-tight text-white">{item.title}</h3>
                     <p className="font-mono text-xs tracking-[0.2em] text-white">{String(i + 1).padStart(2, "0")}</p>

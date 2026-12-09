@@ -40,16 +40,17 @@ function makeFloorTexture() {
   const c = size / 2;
 
   const base = ctx.createRadialGradient(c, c, 0, c, c, c);
-  base.addColorStop(0, "#141414");
-  base.addColorStop(0.7, "#080808");
+  base.addColorStop(0, "#161616");
+  base.addColorStop(0.4, "#0e0e0e");
+  base.addColorStop(0.75, "#060606");
   base.addColorStop(1, "#000000");
   ctx.fillStyle = base;
   ctx.fillRect(0, 0, size, size);
 
-  const pool = ctx.createRadialGradient(c, c, 0, c, c, c * 0.95);
-  pool.addColorStop(0, "rgba(236,234,228,0.25)");
-  pool.addColorStop(0.45, "rgba(200,200,198,0.12)");
-  pool.addColorStop(0.8, "rgba(200,200,198,0.04)");
+  const pool = ctx.createRadialGradient(c, c, 0, c, c, c * 0.98);
+  pool.addColorStop(0, "rgba(236,234,228,0.3)");
+  pool.addColorStop(0.35, "rgba(200,200,198,0.18)");
+  pool.addColorStop(0.7, "rgba(200,200,198,0.08)");
   pool.addColorStop(1, "rgba(0,0,0,0)");
   ctx.fillStyle = pool;
   ctx.fillRect(0, 0, size, size);
@@ -191,7 +192,6 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
   const fadeRef = useRef<HTMLDivElement>(null);
   const hintRef = useRef<HTMLDivElement>(null);
   const loaderRef = useRef<HTMLDivElement>(null);
-  const loaderBarRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const host = canvasHostRef.current;
@@ -231,7 +231,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block";
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.Fog(0x000000, 3, 26);
+    scene.fog = new THREE.Fog(0x000000, 4, 48);
 
     const camera = new THREE.PerspectiveCamera(62, 1, 0.05, 80);
 
@@ -245,7 +245,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
 
     const floorTexture = makeFloorTexture();
     const floor = new THREE.Mesh(
-      new THREE.CircleGeometry(RADIUS * 4, 64),
+      new THREE.CircleGeometry(RADIUS * 12, 64),
       new THREE.MeshBasicMaterial({ map: floorTexture, fog: false, depthTest: false })
     );
     floor.rotation.x = -Math.PI / 2;
@@ -543,9 +543,8 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
       loaded += (loadTarget - loaded) * (reduceMotion ? 1 : 1 - Math.exp(-dt * 14));
       const loaderOut = reduceMotion ? (introStart === Infinity ? 0 : 1) : smooth01(clamp01((introElapsed + 100) / 700));
       const loaderKey = `${loaded.toFixed(3)}|${loaderOut.toFixed(3)}`;
-      if (loaderKey !== lastLoaderKey && loaderRef.current && loaderBarRef.current) {
+      if (loaderKey !== lastLoaderKey && loaderRef.current) {
         lastLoaderKey = loaderKey;
-        loaderBarRef.current.style.transform = `scaleX(${loaded.toFixed(3)})`;
         loaderRef.current.style.opacity = String(1 - loaderOut);
         loaderRef.current.style.transform = reduceMotion ? "" : `scale(${(1 + loaderOut * 0.06).toFixed(4)})`;
         loaderRef.current.style.visibility = loaderOut >= 0.999 ? "hidden" : "visible";
@@ -693,11 +692,8 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
 
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,2,6,0.75)_100%)]" />
 
-        <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-5 px-6 text-center">
+        <div ref={loaderRef} role="status" aria-label={brand} className="pointer-events-none absolute inset-0 z-30 flex flex-col items-center justify-center gap-5 px-6 text-center bg-black">
           <img src="https://storage.googleapis.com/webild/users/user_3N9OwwG71cRvAqhXyp6uHAaymCZ/uploaded-1796744920300-fv5hatsq.png" alt="Frontsite Logo" className="h-8 md:h-10 w-auto object-contain" />
-          <div className="h-px w-[min(12rem,50vw)] overflow-hidden bg-white/15">
-            <div ref={loaderBarRef} className="h-full origin-left scale-x-0 bg-white" />
-          </div>
         </div>
 
         <div ref={hudRef} className="pointer-events-none invisible absolute inset-x-0 top-0 flex opacity-0 items-start p-6 md:p-8 text-white">
