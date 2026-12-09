@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
+import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
 
 export default function HomePage() {
@@ -29,7 +30,7 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Frontsite",
-            description: "Ein Webdesign-Studio aus Augsburg. Wir bauen Websites, die Ihre Kunden in den Bann ziehen."
+            description: "Ein Webdesign-Studio aus Augsburg."
           }}
           chapters={[
             {
@@ -72,50 +73,31 @@ export default function HomePage() {
             {
               title: "Webdesign",
               description: "Websites, die nach Ihnen aussehen. Layout, Animation und Texte aus einer Hand.",
-              tags: [
-                "Design",
-                "Animation"
-              ],
+              tags: [],
               icon: "browser"
             },
             {
               title: "Umsetzung",
               description: "Schnell online, sauber gebaut, auf jedem Gerät flüssig.",
-              tags: [
-                "Mobil",
-                "Für jedes Gerät",
-                "Pflege"
-              ],
+              tags: [],
               icon: "code"
             },
             {
               title: "Logo & Auftritt",
               description: "Logo, Farben und Schrift, damit Ihr Betrieb überall gleich aussieht.",
-              tags: [
-                "Logo",
-                "Farben",
-                "Schrift"
-              ],
+              tags: [],
               icon: "nib"
             },
             {
               title: "Domain & Hosting",
               description: "Domain, Hosting und E-Mail – wir richten alles ein.",
-              tags: [
-                "Domain",
-                "Hosting",
-                "E-Mail"
-              ],
+              tags: [],
               icon: "bag"
             },
             {
               title: "Google & Sichtbarkeit",
               description: "Damit Sie gefunden werden: Google-Profil und lokale Suche.",
-              tags: [
-                "Google",
-                "SEO",
-                "Lokale Suche"
-              ],
+              tags: [],
               icon: "growth"
             }
           ]}
@@ -129,7 +111,7 @@ export default function HomePage() {
           items={[
             {
               name: "Projekt folgt",
-              category: "Handwerk",
+              category: "Café",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
@@ -137,10 +119,18 @@ export default function HomePage() {
             },
             {
               name: "Projekt folgt",
-              category: "Gastronomie",
+              category: "Restaurant",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
+              href: "#"
+            },
+            {
+              name: "Projekt folgt",
+              category: "Einzelhandel",
+              year: "2026",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
               href: "#"
             },
             {
@@ -158,32 +148,46 @@ export default function HomePage() {
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
               href: "#"
-            },
-            {
-              name: "Projekt folgt",
-              category: "Café",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
-              href: "#"
-            },
-            {
-              name: "Projekt folgt",
-              category: "Einzelhandel",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
-              href: "#"
-            },
-            {
-              name: "Projekt folgt",
-              category: "Restaurant",
-              year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
-              href: "#"
             }
           ]}
+        />
+      </div>
+
+      <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonials" data-scene>
+        <TestimonialDragCarousel
+          label="Kunden über uns"
+          title="Stimmen unserer Kunden"
+          description="Erfahren Sie, was unsere Kunden über die Zusammenarbeit mit Frontsite sagen."
+          items={[
+            {
+              quote: "Unsere neue Website sieht fantastisch aus und lädt extrem schnell. Wir bekommen durchweg positives Feedback von unseren Gästen.",
+              name: "Markus Weber",
+              role: "Inhaber, Cafe & Bistro",
+              imageSrc: "photo://portrait of a cheerful cafe owner smiling",
+              imageAlt: "Markus Weber"
+            },
+            {
+              quote: "Vom ersten Konzept bis zur Fertigstellung eine professionelle und reibungslose Zusammenarbeit. Sehr zu empfehlen!",
+              name: "Elena Rossi",
+              role: "Geschäftsführerin, Mode Boutique",
+              imageSrc: "photo://portrait of a confident female entrepreneur",
+              imageAlt: "Elena Rossi"
+            },
+            {
+              quote: "Der Online-Auftritt hat unsere Erwartungen übertroffen. Kunden finden sich sofort zurecht und fragen direkt an.",
+              name: "Thomas Schmidt",
+              role: "Geschäftsführer, Handwerksbetrieb",
+              imageSrc: "photo://portrait of a modern business owner",
+              imageAlt: "Thomas Schmidt"
+            }
+          ]}
+          cta={{
+            title: "Ihr Projekt mit uns?",
+            text: "Lassen Sie uns gemeinsam Ihre neue Website gestalten.",
+            button: "Projekt starten",
+            href: "mailto:kontakt@frontsite.me"
+          }}
+          dragText="Ziehen"
         />
       </div>
 
@@ -197,8 +201,6 @@ export default function HomePage() {
             text: "Projekt starten",
             href: "mailto:kontakt@frontsite.me"
           }}
-          contactPerson="Niklas Küpper"
-          phone="+49 176 70044927"
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="Ein modernes Webdesign Studio mit warmem Licht"
         />
