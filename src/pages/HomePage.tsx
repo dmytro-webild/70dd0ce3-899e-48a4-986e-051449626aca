@@ -112,7 +112,7 @@ export default function HomePage() {
               name: "Projekt folgt",
               category: "Café",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg?_wi=1",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
               href: "#"
             },
@@ -120,7 +120,7 @@ export default function HomePage() {
               name: "Projekt folgt",
               category: "Restaurant",
               year: "2026",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg?_wi=1",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
               href: "#"
             },
@@ -162,13 +162,13 @@ export default function HomePage() {
               quote: "Platzhalter für Kundenreferenz.",
               name: "[Kundenname]",
               role: "[Unternehmen]",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg?_wi=2"
             },
             {
               quote: "Platzhalter für Kundenreferenz.",
               name: "[Kundenname]",
               role: "[Unternehmen]",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg?_wi=2"
             }
           ]}
           cta={{
